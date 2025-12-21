@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\C#\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\dao\\accountdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\dao\\accountdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\usercontrols\\products\\ucproductpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\usercontrols\\products\\ucproductpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
@@ -18,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,12 +30,25 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "AccountDAO.cs",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\DAO\\AccountDAO.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\DAO\\AccountDAO.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\DAO\\AccountDAO.cs",
+              "RelativeToolTip": "CafeManagement\\DAO\\AccountDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T15:25:01.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "ucProductPage.cs",
               "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductPage.cs",
               "RelativeDocumentMoniker": "CafeManagement\\UserControls\\Products\\ucProductPage.cs",
-              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductPage.cs*",
-              "RelativeToolTip": "CafeManagement\\UserControls\\Products\\ucProductPage.cs*",
+              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductPage.cs",
+              "RelativeToolTip": "CafeManagement\\UserControls\\Products\\ucProductPage.cs",
               "ViewState": "AgIAAEoAAAAAAAAAAAAhwHUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-21T11:58:02.345Z",
@@ -39,12 +56,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "ucProductPage.cs [Design]",
               "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductPage.cs",
               "RelativeDocumentMoniker": "CafeManagement\\UserControls\\Products\\ucProductPage.cs",
-              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductPage.cs [Design]*",
-              "RelativeToolTip": "CafeManagement\\UserControls\\Products\\ucProductPage.cs [Design]*",
+              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductPage.cs [Design]",
+              "RelativeToolTip": "CafeManagement\\UserControls\\Products\\ucProductPage.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-21T11:41:17.154Z",
               "EditorCaption": " [Design]"

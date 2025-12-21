@@ -1,5 +1,7 @@
 ﻿using CafeManagement.Models;
 using Microsoft.Data.SqlClient;
+using System.Security.Cryptography;
+using System.Text;
 
 namespace CafeManagement.DAO
 {
@@ -48,7 +50,7 @@ namespace CafeManagement.DAO
                 SqlCommand cmd = new SqlCommand(query, conn);
 
                 cmd.Parameters.AddWithValue("@user", username);
-                cmd.Parameters.AddWithValue("@pass", password);
+                cmd.Parameters.AddWithValue("@pass", HashPassword(password));
 
                 SqlDataReader reader = cmd.ExecuteReader();
 
@@ -98,7 +100,7 @@ namespace CafeManagement.DAO
 
                 cmd.Parameters.AddWithValue("@username", username);
                 cmd.Parameters.AddWithValue("@fullname", fullname);
-                cmd.Parameters.AddWithValue("@password", password);
+                cmd.Parameters.AddWithValue("@password", HashPassword(password));
                 cmd.Parameters.AddWithValue("@roleId", roleId);
 
                 int rows = cmd.ExecuteNonQuery();
@@ -165,10 +167,24 @@ namespace CafeManagement.DAO
                 cmd.Parameters.AddWithValue("@roleId", roleId);
 
                 if (!string.IsNullOrEmpty(password))
-                    cmd.Parameters.AddWithValue("@password", password);
+                    cmd.Parameters.AddWithValue("@password", HashPassword(password));
 
                 return cmd.ExecuteNonQuery() > 0;
             }
         }
+
+        // Hash password
+        private string HashPassword(string password)
+        {
+            using (SHA256 sha256 = SHA256.Create())
+            {
+                byte[] bytes = sha256.ComputeHash(Encoding.UTF8.GetBytes(password));
+                StringBuilder builder = new StringBuilder();
+                foreach (byte b in bytes)
+                    builder.Append(b.ToString("X2")); // X2 để giống với CONVERT(...,2) trong SQL
+                return builder.ToString();
+            }
+        }
+
     }
 }
