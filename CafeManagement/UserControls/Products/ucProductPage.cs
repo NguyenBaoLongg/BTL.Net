@@ -112,5 +112,10 @@ namespace CafeManagement.UserControls.Products
         {
 
         }
+
+        private void lblCategoryTitle_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
