@@ -415,7 +415,7 @@ namespace CafeManagement.Forms
 
             // Cập nhật trạng thái bàn
             tableDAO.UpdateTableStatus(table.TableID, false); // bàn trống
-            table.Status = true;
+            table.Status = false;
 
             // Reset UI sau khi thanh toán
             ResetInfoBill();
@@ -435,7 +435,7 @@ namespace CafeManagement.Forms
             var table = selectedTable.Tag as Table;
 
             // Nếu có món hoặc bàn đang đỏ → xác nhận lưu
-            if (orderList.Count > 0 || !table.Status)
+            if (orderList.Count > 0 || table.Status)
             {
                 var confirm = MessageBox.Show(
                     "Bạn có muốn lưu order cho bàn này không?",
@@ -450,7 +450,7 @@ namespace CafeManagement.Forms
 
             // Lưu bàn = đang phục vụ
             tableDAO.UpdateTableStatus(table.TableID, true);
-            table.Status = false;
+            table.Status = true;
             selectedTable.BackColor = Color.Red;
 
             // Nếu không có món → chỉ lưu trạng thái bàn
