@@ -2,6 +2,10 @@
 using CafeManagement.Models;
 using CafeManagement.UserControls;
 using System.Data;
+using CafeManagement.Forms.Product;
+using CafeManagement.UserControls.Products;
+using ProductModel = CafeManagement.Models.Product;
+
 
 using Table = CafeManagement.Models.Table;
 
@@ -56,7 +60,7 @@ namespace CafeManagement.Forms
                 };
 
                 // Màu mặc định (Trống = trắng, có khách = đỏ)
-                btnTable.BackColor = table.Status ? Color.White : Color.Red;
+                btnTable.BackColor = table.Status ? Color.Red : Color.White;
 
                 // Sự kiện click khi chọn bàn
                 btnTable.Click += (s, e) =>
@@ -75,7 +79,7 @@ namespace CafeManagement.Forms
                         if (selectedTable != null)
                         {
                             var prevTable = selectedTable.Tag as Table;
-                            selectedTable.BackColor = prevTable?.Status == true ? Color.White : Color.Red;
+                            selectedTable.BackColor = prevTable?.Status == true ? Color.Red : Color.White;
                             ResetInfoBill();
                         }
 
@@ -232,7 +236,7 @@ namespace CafeManagement.Forms
         }
 
         // QUẢN LÝ ORDER
-        private void AddToOrder(Product product)
+        private void AddToOrder(ProductModel product)
         {
             var existing = orderList.FirstOrDefault(o => o.Product != null && o.Product.ProductID == product.ProductID);
 
@@ -277,7 +281,7 @@ namespace CafeManagement.Forms
             panelProducts.WrapContents = true;
             panelProducts.FlowDirection = FlowDirection.LeftToRight;
 
-            List<Product> products = productDAO.GetAllProducts();
+            List<ProductModel> products = productDAO.GetAllProducts();
 
             if (currentCategoryId.HasValue)
                 products = products.Where(p => p.CategoryID == currentCategoryId.Value).ToList();
@@ -410,7 +414,7 @@ namespace CafeManagement.Forms
             billForm.ShowDialog();
 
             // Cập nhật trạng thái bàn
-            tableDAO.UpdateTableStatus(table.TableID, true); // bàn trống
+            tableDAO.UpdateTableStatus(table.TableID, false); // bàn trống
             table.Status = true;
 
             // Reset UI sau khi thanh toán
@@ -445,7 +449,7 @@ namespace CafeManagement.Forms
             }
 
             // Lưu bàn = đang phục vụ
-            tableDAO.UpdateTableStatus(table.TableID, false);
+            tableDAO.UpdateTableStatus(table.TableID, true);
             table.Status = false;
             selectedTable.BackColor = Color.Red;
 
@@ -538,7 +542,7 @@ namespace CafeManagement.Forms
 
         private bool ConfirmTableOccupied(Table table)
         {
-            if (!table.Status)
+            if (table.Status)
             {
                 var result = MessageBox.Show(
                     $"{table.TableName} đang có order chưa thanh toán. Bạn có truy cập vào?",

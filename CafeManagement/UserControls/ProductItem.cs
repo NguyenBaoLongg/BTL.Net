@@ -1,10 +1,15 @@
-﻿using CafeManagement.Models;
+﻿using CafeManagement.Helpers;
+using CafeManagement.Models;
+using System;
+using System.Drawing;
+using System.IO;
+using System.Net.Http;
+using System.Threading.Tasks;
 
 namespace CafeManagement.UserControls
 {
     public partial class ProductItem : UserControl
     {
-        // AddClicked event declaration to fix CS0103
         public event EventHandler? AddClicked;
 
         public ProductItem()
@@ -14,7 +19,6 @@ namespace CafeManagement.UserControls
 
         private Product? product;
 
-        // Property để gán Product từ bên ngoài
         public Product? Product
         {
             get => product;
@@ -27,54 +31,70 @@ namespace CafeManagement.UserControls
 
         private async void UpdateUI()
         {
-            if (product != null)
-            {
-                lbProductName.Text = product.ProductName;
-                lbPrice.Text = product.Price.ToString("N0") + " đ";
-
-                // ảnh mặc định trước
-                imgProduct.Image = null;
-
-                if (!string.IsNullOrEmpty(product.ImageURL))
-                {
-                    try
-                    {
-                        var bytes = await Task.Run(async () =>
-                        {
-                            using var httpClient = new HttpClient();
-                            return await httpClient.GetByteArrayAsync(product.ImageURL);
-                        });
-
-                        using var ms = new System.IO.MemoryStream(bytes);
-                        var img = Image.FromStream(ms);
-
-                        // Set ảnh trên UI thread
-                        if (imgProduct.IsHandleCreated)
-                        {
-                            imgProduct.Invoke((MethodInvoker)(() =>
-                            {
-                                imgProduct.Image = img;
-                            }));
-                        }
-                    }
-                    catch
-                    {
-                        if (imgProduct.IsHandleCreated)
-                        {
-                            imgProduct.Invoke((MethodInvoker)(() =>
-                            {
-                                imgProduct.Image = null;
-                            }));
-                        }
-
-                    }
-                }
-            }
-            else
+            if (product == null)
             {
                 lbProductName.Text = "Product";
                 lbPrice.Text = "0";
                 imgProduct.Image = null;
+                return;
+            }
+
+            lbProductName.Text = product.ProductName;
+            lbPrice.Text = product.Price.ToString("N0") + " đ";
+
+            imgProduct.Image = null;
+
+            if (string.IsNullOrEmpty(product.ImageURL))
+                return;
+
+            // 1) base64
+            try
+            {
+                if (product.ImageURL.Length > 100)
+                {
+                    var bytes = Convert.FromBase64String(product.ImageURL);
+                    var img = ImageHelper.BytesToImage(bytes);
+                    if (img != null) imgProduct.Image = img;
+                    return;
+                }
+            }
+            catch { }
+
+            // 2) local file
+            try
+            {
+                if (File.Exists(product.ImageURL))
+                {
+                    imgProduct.Image = Image.FromFile(product.ImageURL);
+                    return;
+                }
+            }
+            catch { }
+
+            // 3) HTTP(s) URL
+            try
+            {
+                if (Uri.IsWellFormedUriString(product.ImageURL, UriKind.Absolute))
+                {
+                    var bytes = await Task.Run(async () =>
+                    {
+                        using var httpClient = new HttpClient();
+                        return await httpClient.GetByteArrayAsync(product.ImageURL);
+                    });
+
+                    using var ms = new MemoryStream(bytes);
+                    var img = Image.FromStream(ms);
+
+                    if (imgProduct.IsHandleCreated)
+                        imgProduct.Invoke((MethodInvoker)(() => imgProduct.Image = img));
+
+                    return;
+                }
+            }
+            catch
+            {
+                if (imgProduct.IsHandleCreated)
+                    imgProduct.Invoke((MethodInvoker)(() => imgProduct.Image = null));
             }
         }
 

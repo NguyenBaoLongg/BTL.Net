@@ -1,4 +1,10 @@
-﻿using CafeManagement.Models;
+﻿using CafeManagement.Helpers;
+using CafeManagement.Models;
+using System;
+using System.Drawing;
+using System.IO;
+using System.Net.Http;
+using System.Threading.Tasks;
 
 namespace CafeManagement.UserControls
 {
@@ -15,30 +21,60 @@ namespace CafeManagement.UserControls
 
                 if (product != null)
                 {
-                    // Hiển thị tên sản phẩm
                     lblProductName.Text = product.ProductName;
-
-                    // Hiển thị giá
                     lblPrice.Text = product.Price.ToString("N0") + " VND";
 
-                    // Load ảnh sản phẩm từ URL
-                    if (!string.IsNullOrEmpty(product.ImageURL))
-                    {
-                        try
-                        {
-                            imgProduct.SizeMode = PictureBoxSizeMode.Zoom;  // tránh méo ảnh
-                            imgProduct.LoadAsync(product.ImageURL);       // Load ảnh URL không treo UI
-                        }
-                        catch
-                        {
-                            imgProduct.Image = null; // tránh crash nếu lỗi
-                        }
-                    }
-                    else
-                    {
-                        imgProduct.Image = null;
-                    }
+                    LoadProductImageAsync();
                 }
+            }
+        }
+
+        private async void LoadProductImageAsync()
+        {
+            imgProduct.Image = null;
+            imgProduct.SizeMode = PictureBoxSizeMode.Zoom;
+
+            if (product == null || string.IsNullOrEmpty(product.ImageURL))
+                return;
+
+            // base64
+            try
+            {
+                if (product.ImageURL.Length > 100)
+                {
+                    var bytes = Convert.FromBase64String(product.ImageURL);
+                    imgProduct.Image = ImageHelper.BytesToImage(bytes);
+                    return;
+                }
+            }
+            catch { }
+
+            // local file
+            try
+            {
+                if (File.Exists(product.ImageURL))
+                {
+                    imgProduct.Image = Image.FromFile(product.ImageURL);
+                    return;
+                }
+            }
+            catch { }
+
+            // http(s)
+            try
+            {
+                if (Uri.IsWellFormedUriString(product.ImageURL, UriKind.Absolute))
+                {
+                    using var httpClient = new HttpClient();
+                    var bytes = await httpClient.GetByteArrayAsync(product.ImageURL);
+                    using var ms = new MemoryStream(bytes);
+                    imgProduct.Image = Image.FromStream(ms);
+                    return;
+                }
+            }
+            catch
+            {
+                imgProduct.Image = null;
             }
         }
 
@@ -49,7 +85,7 @@ namespace CafeManagement.UserControls
             set
             {
                 quantity = value;
-                tbAmount.Text = quantity.ToString(); // cập nhật textbox hiển thị số lượng
+                tbAmount.Text = quantity.ToString();
             }
         }
 
@@ -60,7 +96,6 @@ namespace CafeManagement.UserControls
         {
             InitializeComponent();
 
-            // Đồng bộ textbox khi người dùng nhập tay
             tbAmount.Leave += (s, e) => ParseAndSetQuantityFromTextbox();
             tbAmount.KeyDown += (s, e) =>
             {
@@ -70,12 +105,11 @@ namespace CafeManagement.UserControls
                     e.SuppressKeyPress = true;
                 }
             };
-
         }
+
         private void ParseAndSetQuantityFromTextbox()
         {
-            int parsed;
-            if (!int.TryParse(tbAmount.Text, out parsed) || parsed < 1)
+            if (!int.TryParse(tbAmount.Text, out int parsed) || parsed < 1)
                 parsed = 1;
 
             if (parsed != quantity)
@@ -107,7 +141,6 @@ namespace CafeManagement.UserControls
 
         private void lblProductName_Click(object sender, EventArgs e)
         {
-
         }
     }
 }

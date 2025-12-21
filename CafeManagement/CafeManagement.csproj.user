@@ -8,10 +8,28 @@
     <Compile Update="Forms\Dashboard.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Forms\Employee\AddEmployeeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Employee\EditEmployeeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Forms\LoginForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Forms\Product\AddCategoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Product\AddProductForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="UserControls\BillItems.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControls\Employee\EmployeeCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControls\Employee\ucEmployee.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Update="UserControls\fmAnalysis.cs">
@@ -24,6 +42,21 @@
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Update="UserControls\ProductItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControls\Products\ucCategoryItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControls\Products\ucProductCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControls\Products\ucProductPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControls\Setting\TableItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControls\Setting\ucSetting.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Update="UserControls\TopSellingProducts.cs">

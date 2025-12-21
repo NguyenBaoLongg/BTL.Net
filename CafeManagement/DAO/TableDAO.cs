@@ -1,83 +1,111 @@
 ﻿using CafeManagement.Models;
 using Microsoft.Data.SqlClient;
+using System.Data;
 
 namespace CafeManagement.DAO
 {
     internal class TableDAO
     {
-        private string connectionString = "Server=localhost\\SQLEXPRESS; Database=CafeManagement; Integrated Security=True; Integrated Security=True; TrustServerCertificate=True;";
+        private readonly string connectionString =
+            "Server=localhost\\SQLEXPRESS; Database=CafeManagement; Integrated Security=True; TrustServerCertificate=True;";
 
         public List<Table> GetAllTables()
         {
-            List<Table> tables = new List<Table>();
+            List<Table> tables = new();
 
-            using (SqlConnection conn = new SqlConnection(connectionString))
+            using SqlConnection conn = new(connectionString);
+            conn.Open();
+
+            const string query = "SELECT * FROM TableCafe";
+            using SqlCommand cmd = new(query, conn);
+            using SqlDataReader reader = cmd.ExecuteReader();
+
+            while (reader.Read())
             {
-                conn.Open();
-                string query = "SELECT * FROM TableCafe";
-                SqlCommand cmd = new SqlCommand(query, conn);
-                SqlDataReader reader = cmd.ExecuteReader();
-
-                while (reader.Read())
+                tables.Add(new Table
                 {
-                    tables.Add(new Table
-                    {
-                        TableID = (int)reader["TableID"],
-                        TableName = reader["TableName"] as string ?? string.Empty,
-                        Status = (bool)reader["Status"]
-                    });
-                }
+                    TableID = (int)reader["TableID"],
+                    TableName = reader["TableName"] as string ?? string.Empty,
+                    Status = (bool)reader["Status"] // true=Trống, false=Có khách
+                });
             }
 
             return tables;
         }
 
-        // Lấy bàn theo ID
-        public Table GetTableById(int tableId)
+        
+        // ===== CRUD for Settings page =====
+
+        public void InsertTable(string name)
         {
-            Table table = null;
+            using SqlConnection conn = new(connectionString);
+            conn.Open();
 
-            using (SqlConnection conn = new SqlConnection(connectionString))
-            {
-                conn.Open();
-                string query = "SELECT TableID, TableName, Status FROM TableCafe WHERE TableID = @id";
-                using (SqlCommand cmd = new SqlCommand(query, conn))
-                {
-                    cmd.Parameters.AddWithValue("@id", tableId);
-
-                    using (SqlDataReader reader = cmd.ExecuteReader())
-                    {
-                        if (reader.Read())
-                        {
-                            table = new Table
-                            {
-                                TableID = reader.GetInt32(0),
-                                TableName = reader.GetString(1),
-                                Status = reader.GetBoolean(2)
-                            };
-                        }
-                    }
-                }
-            }
-
-            return table;
+            const string query = "INSERT INTO TableCafe (TableName, Status) VALUES (@Name, 0)";
+            using SqlCommand cmd = new(query, conn);
+            cmd.Parameters.Add("@Name", SqlDbType.NVarChar, 200).Value = name;
+            cmd.ExecuteNonQuery();
         }
 
-        // Cập nhật trạng thái bàn
-        public void UpdateTableStatus(int tableId, bool status)
+
+        public void UpdateTable(int id, string newName, bool status)
         {
-            using (SqlConnection conn = new SqlConnection(connectionString))
-            {
-                conn.Open();
-                string query = "UPDATE TableCafe SET Status = @status WHERE TableID = @id";
-                using (SqlCommand cmd = new SqlCommand(query, conn))
-                {
-                    cmd.Parameters.AddWithValue("@status", status);
-                    cmd.Parameters.AddWithValue("@id", tableId);
-                    cmd.ExecuteNonQuery();
-                }
-            }
+            using SqlConnection conn = new(connectionString);
+            conn.Open();
+
+            const string query = "UPDATE TableCafe SET TableName=@Name, Status=@Status WHERE TableID=@ID";
+            using SqlCommand cmd = new(query, conn);
+
+            cmd.Parameters.Add("@Name", SqlDbType.NVarChar, 200).Value = newName;
+            cmd.Parameters.Add("@Status", SqlDbType.Bit).Value = status;
+            cmd.Parameters.Add("@ID", SqlDbType.Int).Value = id;
+
+            cmd.ExecuteNonQuery();
         }
 
+        public void DeleteTable(int id)
+        {
+            using SqlConnection conn = new(connectionString);
+            conn.Open();
+
+            const string query = "DELETE FROM TableCafe WHERE TableID=@ID";
+            using SqlCommand cmd = new(query, conn);
+            cmd.Parameters.Add("@ID", SqlDbType.Int).Value = id;
+            cmd.ExecuteNonQuery();
+        }
+
+        public void UpdateTableStatus(int id, bool status)
+        {
+            using SqlConnection conn = new(connectionString);
+            conn.Open();
+
+            const string query = "UPDATE TableCafe SET Status=@Status WHERE TableID=@ID";
+            using SqlCommand cmd = new(query, conn);
+
+            cmd.Parameters.Add("@Status", SqlDbType.Bit).Value = status;
+            cmd.Parameters.Add("@ID", SqlDbType.Int).Value = id;
+
+            cmd.ExecuteNonQuery();
+        }
+
+        public Table? GetTableById(int id)
+        {
+            using SqlConnection conn = new(connectionString);
+            conn.Open();
+
+            const string query = "SELECT * FROM TableCafe WHERE TableID=@ID";
+            using SqlCommand cmd = new(query, conn);
+            cmd.Parameters.Add("@ID", SqlDbType.Int).Value = id;
+
+            using var reader = cmd.ExecuteReader();
+            if (!reader.Read()) return null;
+
+            return new Table
+            {
+                TableID = (int)reader["TableID"],
+                TableName = reader["TableName"] as string ?? string.Empty,
+                Status = (bool)reader["Status"]
+            };
+        }
     }
 }

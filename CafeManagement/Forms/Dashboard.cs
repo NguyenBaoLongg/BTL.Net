@@ -1,5 +1,8 @@
 ﻿using btl;
 using CafeManagement.Models;
+using CafeManagement.UserControls.Employee;
+using CafeManagement.UserControls.Products;
+using CafeManagement.UserControls.Setting;
 
 namespace CafeManagement.Forms
 {
@@ -15,16 +18,24 @@ namespace CafeManagement.Forms
         {
             InitializeComponent();
 
+            this.account = account;
             this.loginForm = login;
             this.FormClosed += Dashboard_FormClosed;
 
-            // Mặc định khi vào Dashboard → btnRevenue active
+            // Mặc định khi vào Dashboard → Revenue active + load UI
             SetActiveButton(btnRevenue);
+            LoadUserControl(new fmAnalysis());
         }
 
         public Dashboard(Account account)
         {
             this.account = account;
+            InitializeComponent();
+
+            this.FormClosed += Dashboard_FormClosed;
+
+            SetActiveButton(btnRevenue);
+            LoadUserControl(new fmAnalysis());
         }
 
         private void LoadUserControl(UserControl uc)
@@ -36,112 +47,83 @@ namespace CafeManagement.Forms
 
         private void SetActiveButton(Button btn)
         {
-            // Nếu click button đang active → không làm gì
             if (currentButton == btn)
                 return;
 
-            // Reset màu button cũ
             if (currentButton != null)
                 currentButton.BackColor = Color.FromArgb(30, 30, 46);
 
-            // Đổi màu button mới
             btn.BackColor = Color.DeepPink;
             currentButton = btn;
         }
 
         private void btnCashier_Click(object sender, EventArgs e)
         {
-            if (sender is Button btn)
+            if (sender is Button btn && currentButton != btn)
             {
-                // Nếu button này đang active → không reload
-                if (currentButton != btn)
-                {
-                    SetActiveButton(btn);
-                    LoadUserControl(new ucCashier());
-                }
+                SetActiveButton(btn);
+                LoadUserControl(new ucCashier());
             }
         }
 
         private void btnRevenue_Click(object sender, EventArgs e)
         {
-            if (sender is Button btn)
+            if (sender is Button btn && currentButton != btn)
             {
-                // Nếu button này đang active → không reload
-                if (currentButton != btn)
-                {
-                    SetActiveButton(btn);
-                    //splitContainerDashboard.Panel2.Controls.Clear(); // xóa hết nội dung → rỗng
-                    LoadUserControl(new fmAnalysis());
-                }
+                SetActiveButton(btn);
+                LoadUserControl(new fmAnalysis());
             }
         }
 
         private void btnProduct_Click(object sender, EventArgs e)
         {
-            if (sender is Button btn)
+            if (sender is Button btn && currentButton != btn)
             {
-                // Nếu button này đang active → không reload
-                if (currentButton != btn)
-                {
-                    SetActiveButton(btn);
-                    splitContainerDashboard.Panel2.Controls.Clear(); // xóa hết nội dung → rỗng
-                    //LoadUserControl(new ucProductPage());
-                }
+                SetActiveButton(btn);
+                LoadUserControl(new ucProductPage());
             }
         }
 
         private void btnStaff_Click(object sender, EventArgs e)
         {
-            if (sender is Button btn)
+            if (sender is Button btn && currentButton != btn)
             {
-                // Nếu button này đang active → không reload
-                if (currentButton != btn)
-                {
-                    SetActiveButton(btn);
-                    splitContainerDashboard.Panel2.Controls.Clear(); // xóa hết nội dung → rỗng
-                    //LoadUserControl(new ucEmployee());
-                }
+                SetActiveButton(btn);
+
+                var uc = new ucEmployee();
+                uc.ShowEmployeeList(); // load data
+                LoadUserControl(uc);
             }
         }
 
         private void btnBill_Click(object sender, EventArgs e)
         {
-            if (sender is Button btn)
+            if (sender is Button btn && currentButton != btn)
             {
-                // Nếu button này đang active → không reload
-                if (currentButton != btn)
-                {
-                    SetActiveButton(btn);
-                    //splitContainerDashboard.Panel2.Controls.Clear(); // xóa hết nội dung → rỗng
-                    LoadUserControl(new fmBill());
-                }
+                SetActiveButton(btn);
+                LoadUserControl(new fmBill());
             }
         }
+
         private void btnSetting_Click(object sender, EventArgs e)
         {
-            if (sender is Button btn)
+            if (sender is Button btn && currentButton != btn)
             {
-                // Nếu button này đang active → không reload
-                if (currentButton != btn)
-                {
-                    SetActiveButton(btn);
-                    splitContainerDashboard.Panel2.Controls.Clear(); // xóa hết nội dung → rỗng
-                    //LoadUserControl(new ucSetting());
-                }
+                SetActiveButton(btn);
+
+                var ucSet = new ucSetting();
+                ucSet.ShowTableList();
+                LoadUserControl(ucSet);
             }
         }
 
         private void btnAccount_Click(object sender, EventArgs e)
         {
-            if (sender is Button btn)
+            if (sender is Button btn && currentButton != btn)
             {
-                // Nếu button này đang active → không reload
-                if (currentButton != btn)
-                {
-                    SetActiveButton(btn);
-                    splitContainerDashboard.Panel2.Controls.Clear(); // xóa hết nội dung → rỗng
-                    //LoadUserControl(new ucStaff());
-                }
+                SetActiveButton(btn);
+                splitContainerDashboard.Panel2.Controls.Clear();
+                // TODO: add account page if you have one
             }
         }
 
@@ -156,31 +138,22 @@ namespace CafeManagement.Forms
 
             if (result == DialogResult.Yes)
             {
-                isLogout = true;   // Đánh dấu là logout
+                isLogout = true;
 
                 if (loginForm != null)
                 {
-                    loginForm.ResetLoginForm(); //reset password
-                    loginForm?.Show();   // mở lại form gốc
+                    loginForm.ResetLoginForm();
+                    loginForm.Show();
                 }
 
-                this.Close();
-
-                this.Close(); // Đóng Dashboard
-            }
-            else
-            {
-                // Không làm gì nếu người dùng chọn No
-                return;
+                Close();
             }
         }
 
         private void Dashboard_FormClosed(object? sender, FormClosedEventArgs e)
         {
             if (!isLogout)
-            {
-                Application.Exit(); // Chỉ thoát chương trình nếu bấm X
-            }
+                Application.Exit();
         }
     }
 }
