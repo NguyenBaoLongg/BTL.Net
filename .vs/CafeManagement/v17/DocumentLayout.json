@@ -3,6 +3,42 @@
   "WorkspaceRootPath": "D:\\C#\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\usercontrols\\products\\ucproductcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\usercontrols\\products\\ucproductcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\usercontrols\\employee\\employeecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\usercontrols\\employee\\employeecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\helpers\\imagehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\helpers\\imagehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\forms\\product\\addcategoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\forms\\product\\addcategoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\forms\\product\\addproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\forms\\product\\addproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\forms\\product\\addproductform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\forms\\product\\addproductform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\forms\\product\\addproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\forms\\product\\addproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\usercontrols\\products\\ucproductpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\usercontrols\\products\\ucproductpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\usercontrols\\products\\ucproductcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\usercontrols\\products\\ucproductcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\usercontrols\\uccashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\usercontrols\\uccashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -51,24 +87,8 @@
       "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\forms\\employee\\addemployeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\forms\\product\\addcategoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\forms\\product\\addcategoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\forms\\product\\addproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\forms\\product\\addproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\forms\\product\\addproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\forms\\product\\addproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\usercontrols\\products\\ucproductpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\usercontrols\\products\\ucproductpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|d:\\c#\\cafemanagement\\usercontrols\\products\\ucproductpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31409DE4-6BD7-431F-8963-A39695374849}|CafeManagement\\CafeManagement.csproj|solutionrelative:cafemanagement\\usercontrols\\products\\ucproductpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -78,7 +98,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -86,59 +106,132 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "EditEmployeeForm.cs",
-              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs",
-              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs",
-              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs",
-              "RelativeToolTip": "CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAswEwAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-21T17:22:09.684Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AddEmployeeForm.cs",
-              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs",
-              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs",
-              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs",
-              "RelativeToolTip": "CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwHkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-21T17:21:13.581Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ProductItem.cs",
-              "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\ProductItem.cs",
-              "RelativeDocumentMoniker": "CafeManagement\\UserControls\\ProductItem.cs",
-              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\ProductItem.cs",
-              "RelativeToolTip": "CafeManagement\\UserControls\\ProductItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-21T16:49:00.115Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ucSetting.cs",
-              "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\Setting\\ucSetting.cs",
-              "RelativeDocumentMoniker": "CafeManagement\\UserControls\\Setting\\ucSetting.cs",
-              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\Setting\\ucSetting.cs",
-              "RelativeToolTip": "CafeManagement\\UserControls\\Setting\\ucSetting.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAnwCYAAAAYAAAAAAAAAA==",
+              "Title": "EmployeeCard.cs",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\Employee\\EmployeeCard.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\UserControls\\Employee\\EmployeeCard.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\Employee\\EmployeeCard.cs",
+              "RelativeToolTip": "CafeManagement\\UserControls\\Employee\\EmployeeCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-21T15:57:56.158Z",
+              "WhenOpened": "2025-12-21T18:15:24.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ImageHelper.cs",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\Helpers\\ImageHelper.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\Helpers\\ImageHelper.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\Helpers\\ImageHelper.cs",
+              "RelativeToolTip": "CafeManagement\\Helpers\\ImageHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T18:13:35.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddProductForm.Designer.cs",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Product\\AddProductForm.Designer.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Product\\AddProductForm.Designer.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Product\\AddProductForm.Designer.cs",
+              "RelativeToolTip": "CafeManagement\\Forms\\Product\\AddProductForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T18:13:24.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ucProductCard.cs",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductCard.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\UserControls\\Products\\ucProductCard.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductCard.cs*",
+              "RelativeToolTip": "CafeManagement\\UserControls\\Products\\ucProductCard.cs*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T18:12:49.637Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "ucProductCard.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductCard.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\UserControls\\Products\\ucProductCard.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductCard.cs [Design]*",
+              "RelativeToolTip": "CafeManagement\\UserControls\\Products\\ucProductCard.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T18:11:59.229Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddEmployeeForm.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs [Design]",
+              "RelativeToolTip": "CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T15:45:49.383Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ucProductPage.cs",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductPage.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\UserControls\\Products\\ucProductPage.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductPage.cs",
+              "RelativeToolTip": "CafeManagement\\UserControls\\Products\\ucProductPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T11:58:02.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddProductForm.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Product\\AddProductForm.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Product\\AddProductForm.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Product\\AddProductForm.cs [Design]",
+              "RelativeToolTip": "CafeManagement\\Forms\\Product\\AddProductForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T15:43:08.156Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddCategoryForm.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Product\\AddCategoryForm.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Product\\AddCategoryForm.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Product\\AddCategoryForm.cs [Design]",
+              "RelativeToolTip": "CafeManagement\\Forms\\Product\\AddCategoryForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T15:45:41.999Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EditEmployeeForm.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs [Design]",
+              "RelativeToolTip": "CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T15:45:52.867Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "TableItem.cs",
               "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\Setting\\TableItem.cs",
               "RelativeDocumentMoniker": "CafeManagement\\UserControls\\Setting\\TableItem.cs",
@@ -152,30 +245,71 @@
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "EditEmployeeForm.cs [Design]",
-              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs",
-              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs",
-              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs [Design]",
-              "RelativeToolTip": "CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs [Design]",
+              "Title": "ucSetting.cs",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\Setting\\ucSetting.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\UserControls\\Setting\\ucSetting.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\Setting\\ucSetting.cs",
+              "RelativeToolTip": "CafeManagement\\UserControls\\Setting\\ucSetting.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAnwCYAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-21T15:45:52.867Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-12-21T15:57:56.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductItem.cs",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\ProductItem.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\UserControls\\ProductItem.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\ProductItem.cs",
+              "RelativeToolTip": "CafeManagement\\UserControls\\ProductItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T16:49:00.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddProductForm.cs",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Product\\AddProductForm.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Product\\AddProductForm.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Product\\AddProductForm.cs",
+              "RelativeToolTip": "CafeManagement\\Forms\\Product\\AddProductForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T15:43:11.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddEmployeeForm.cs",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs",
+              "RelativeToolTip": "CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T17:21:13.581Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "AddEmployeeForm.cs [Design]",
-              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs",
-              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs",
-              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs [Design]",
-              "RelativeToolTip": "CafeManagement\\Forms\\Employee\\AddEmployeeForm.cs [Design]",
+              "Title": "EditEmployeeForm.cs",
+              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs",
+              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs",
+              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs",
+              "RelativeToolTip": "CafeManagement\\Forms\\Employee\\EditEmployeeForm.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAswEwAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-21T15:45:49.383Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-12-21T17:22:09.684Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 9,
               "Title": "ucCashier.cs",
               "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\ucCashier.cs",
               "RelativeDocumentMoniker": "CafeManagement\\UserControls\\ucCashier.cs",
@@ -188,7 +322,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 14,
               "Title": "OrderItem.cs",
               "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\OrderItem.cs",
               "RelativeDocumentMoniker": "CafeManagement\\UserControls\\OrderItem.cs",
@@ -201,7 +335,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 15,
               "Title": "AccountDAO.cs",
               "DocumentMoniker": "D:\\C#\\CafeManagement\\DAO\\AccountDAO.cs",
               "RelativeDocumentMoniker": "CafeManagement\\DAO\\AccountDAO.cs",
@@ -214,7 +348,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 16,
               "Title": "TableDAO.cs",
               "DocumentMoniker": "D:\\C#\\CafeManagement\\DAO\\TableDAO.cs",
               "RelativeDocumentMoniker": "CafeManagement\\DAO\\TableDAO.cs",
@@ -227,19 +361,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "AddCategoryForm.cs [Design]",
-              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Product\\AddCategoryForm.cs",
-              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Product\\AddCategoryForm.cs",
-              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Product\\AddCategoryForm.cs [Design]",
-              "RelativeToolTip": "CafeManagement\\Forms\\Product\\AddCategoryForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-21T15:45:41.999Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 18,
               "Title": "ucCashier.cs [Design]",
               "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\ucCashier.cs",
               "RelativeDocumentMoniker": "CafeManagement\\UserControls\\ucCashier.cs",
@@ -251,45 +373,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "AddProductForm.cs",
-              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Product\\AddProductForm.cs",
-              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Product\\AddProductForm.cs",
-              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Product\\AddProductForm.cs",
-              "RelativeToolTip": "CafeManagement\\Forms\\Product\\AddProductForm.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-21T15:43:11.528Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "AddProductForm.cs [Design]",
-              "DocumentMoniker": "D:\\C#\\CafeManagement\\Forms\\Product\\AddProductForm.cs",
-              "RelativeDocumentMoniker": "CafeManagement\\Forms\\Product\\AddProductForm.cs",
-              "ToolTip": "D:\\C#\\CafeManagement\\Forms\\Product\\AddProductForm.cs [Design]",
-              "RelativeToolTip": "CafeManagement\\Forms\\Product\\AddProductForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-21T15:43:08.156Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ucProductPage.cs",
-              "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductPage.cs",
-              "RelativeDocumentMoniker": "CafeManagement\\UserControls\\Products\\ucProductPage.cs",
-              "ToolTip": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductPage.cs",
-              "RelativeToolTip": "CafeManagement\\UserControls\\Products\\ucProductPage.cs",
-              "ViewState": "AgIAAEoAAAAAAAAAAAAhwHUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-21T11:58:02.345Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "ucProductPage.cs [Design]",
               "DocumentMoniker": "D:\\C#\\CafeManagement\\UserControls\\Products\\ucProductPage.cs",
               "RelativeDocumentMoniker": "CafeManagement\\UserControls\\Products\\ucProductPage.cs",

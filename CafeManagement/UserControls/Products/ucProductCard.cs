@@ -27,7 +27,7 @@ namespace CafeManagement.UserControls.Products
         private void LoadData()
         {
             lblName.Text = product.Name;
-            lblPrice.Text = product.Price.ToString("C");
+            lblPrice.Text = $"{product.Price:N0} đ";
 
             picImage.Image = null;
 
